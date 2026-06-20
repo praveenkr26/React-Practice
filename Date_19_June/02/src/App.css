@@ -1,0 +1,47 @@
+div{
+  background-color: rgb(255, 253, 253);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+h1{
+  color: blue;
+  font-size: 36px;
+
+}
+
+a{
+  background-color: green;
+  padding: 5px 10px;
+  border: none;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+a:hover{
+  background-color: blue;
+  transition: all .5s;
+}
+
+img{
+  width: 150px;
+  align-self: center;
+  border-radius: 50%;
+  margin-top: 1em;
+  animation: scale 1s infinite alternate;
+}
+
+p{
+  font-size: 20px;
+}
+
+@keyframes scale{
+  to{
+    width: 150px;
+  }
+  from{
+    width: 160px;
+    border: 3px 5px solid green;
+  }
+}
