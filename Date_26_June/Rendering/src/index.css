@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 10px;
+  box-sizing: border-box;
+  
+}
+
+table,tr,th,td{
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 5px 10px;
+}
+
+
+.Logo{
+  background-color:rgb(255, 242, 0);
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+}
+
+img{
+width: 300px;
+}
+
+button{
+  background-color: red;
+  font-size: 30px;
+  border-radius: 100px;
+  cursor: pointer;
+  padding: 40px 50px;
+  margin: 10% 40%;
+}
